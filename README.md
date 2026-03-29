@@ -1,4 +1,4 @@
-# HTTP Cats Viewer (Task 16.1)
+# HTTP Cats Viewer
 
 ## Description
 A fun, interactive tool that fetches and displays cat-themed images representing various HTTP status codes. It helps developers visualize server responses in a memorable way.
